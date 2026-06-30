@@ -1,0 +1,2 @@
+This file was created in new-branch!
+Working with branches is easy.
